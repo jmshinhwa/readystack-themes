@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/rulestamp-ai-visibility",
+  "title": "Rulestamp AI Visibility",
+  "description": "Read-only weekly ChatGPT and Perplexity brand mentions, citations, shifts and AI crawler fixes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getreadystack.com/ai-visibility-tracking/#mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://geo.getreadystack.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer + the license key of your AI Visibility Tracker plan. 'Bearer demo' opens the public demo workspace (the publisher's own site).",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {license_key}",
+          "variables": {
+            "license_key": {
+              "description": "License key from your tracker subscription, or demo",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "demo"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
