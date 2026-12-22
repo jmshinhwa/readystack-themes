@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/rulestamp-ai-crawler-audit",
+  "title": "Rulestamp AI Crawler Audit",
+  "description": "Fetch your pages as OAI-SearchBot, PerplexityBot, ClaudeBot, GPTBot, Googlebot: blocks, JS shells",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/rulestamp/ai-readiness-seo-audit",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=rulestamp/ai-readiness-seo-audit",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer + your Apify API token (Apify Console > Settings > API & Integrations). Runs are billed to your Apify account at the Actor's pay-per-event price.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
