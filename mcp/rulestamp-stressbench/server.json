@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/rulestamp-stressbench-hallucination-test",
+  "title": "Rulestamp StressBench: hallucination test for your Claude prompt",
+  "description": "Before you ship: how often your Claude prompt invents a due date the invoice lacks, and the fix.",
+  "version": "1.5.0",
+  "websiteUrl": "https://getreadystack.com/stressbench/connector/",
+  "icons": [
+    {
+      "src": "https://mcp.getreadystack.com/stress/own/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getreadystack.com/stress/own/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Rulestamp",
+      "what_you_hold": "Two counts and a repaired schema. StressBench runs your own prompt and JSON schema 50 or 200 times on a sample text from which one value was taken out, and counts how often Claude fills it in anyway: half of the runs with your schema, half with that one field allowed to be null. You see both counts, the values Claude wrote, and the cured schema to copy.",
+      "needs": "The check of your code (lint_silent_fail) works without a key. Live tests run on your own Anthropic API key and are billed by Anthropic to your own account.",
+      "your_key": "This server receives your Anthropic API key. You type it on the OAuth connect page. It is not stored: it is encrypted inside the access token that your client holds, and opened in memory only while one of your calls is being answered. You also set the most it may spend in a day, and the server keeps to it.",
+      "tools": ["lint_silent_fail", "run_live_stress_test", "get_test_result"],
+      "privacy": "https://getreadystack.com/pages/privacy.html#stress-own",
+      "support": "support@getreadystack.com",
+      "note": "Use invented sample texts only, never real customer data. Not affiliated with Anthropic."
+    }
+  }
+}
