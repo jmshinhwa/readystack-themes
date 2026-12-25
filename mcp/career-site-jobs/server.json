@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/jobs-visa-sponsorship-career-sites",
+  "title": "Rulestamp Jobs with Visa Answer",
+  "description": "Open jobs read live from employers’ own career sites: pay, last day to apply, can they sponsor a visa",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/rulestamp/career-site-jobs-api",
+  "repository": {
+    "url": "https://github.com/jmshinhwa/career-site-jobs-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=rulestamp/career-site-jobs-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Only for clients that cannot sign in to Apify in the browser: Bearer and your Apify API token. Runs are billed to your Apify account, $1.20 per 1,000 jobs.",
+          "isRequired": false,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token",
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
