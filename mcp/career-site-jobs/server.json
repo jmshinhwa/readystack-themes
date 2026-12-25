@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jmshinhwa/jobs-visa-sponsorship-career-sites",
   "title": "Rulestamp Jobs with Visa Answer",
-  "description": "Open jobs read live from employers’ own career sites: pay, last day to apply, can they sponsor a visa",
+  "description": "Open jobs read live from employers’ own career sites: pay, last day to apply, visa sponsor or not",
   "version": "1.0.0",
   "websiteUrl": "https://apify.com/rulestamp/career-site-jobs-api",
   "repository": {
