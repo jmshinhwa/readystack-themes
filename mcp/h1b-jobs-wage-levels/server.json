@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jmshinhwa/h1b-jobs-wage-levels",
+  "title": "H-1B Jobs & Wage Levels",
+  "description": "Open US jobs that sponsor a visa, with the pay's H-1B wage level now and from 9 February 2027",
+  "version": "1.0.1",
+  "websiteUrl": "https://jmshinhwa.org/tools/h1b-wage-level-jobs/",
+  "icons": [
+    {
+      "src": "https://mcp.getreadystack.com/visa/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getreadystack.com/visa/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Rulestamp",
+      "what_you_hold": "A list of open US jobs, each opened again on the employer's own site, with the ad's own sentence about sponsoring, the pay, the H-1B wage level of that pay today and from 9 February 2027, and how many H-1B papers the company filed last government year.",
+      "needs": "Nothing: no key, no account.",
+      "tools": [
+        "find_visa_sponsor_jobs",
+        "check_h1b_wage_level",
+        "check_company_h1b_history"
+      ],
+      "sources": "US Department of Labor (wage tables July 2026 to June 2027, H-1B filings October 2025 to September 2026), employers' own career sites. The February wage levels are our estimate until the Department publishes its table.",
+      "privacy": "https://getreadystack.com/pages/privacy#visa",
+      "support": "support@getreadystack.com",
+      "note": "Public data, not legal advice. Not affiliated with the US government or Anthropic."
+    }
+  }
+}
